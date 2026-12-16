@@ -1,6 +1,10 @@
-# Wildcat Wobble
+# Self-Balancing Robot | Wildcat Wobble
 
 Wildcat Wobble is a two-wheeled, self-balancing robot developed for Northwestern University's CE 346: Embedded Systems course. The robot uses onboard sensors and feedback control to maintain its balance while interacting with its environment through animated facial expressions.
+
+**Team:** [LalCelik](https://github.com/LalCelik), [AdamLi111](https://github.com/AdamLi111) and [Tyler Moran](https://github.com/tyler3601).
+
+This portfolio copy preserves the development history of our [original team repository](https://github.com/LalCelik/Wildcat-Wobble).
 
 ## Demo
 
